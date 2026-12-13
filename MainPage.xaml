@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="lsTipCalculator.MainPage">
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" Padding="20,40,20,20">
+            <Label Text="Bill amount" />
+            <Entry x:Name="txtBillAmount" Keyboard="Numeric" Placeholder="Enter bill amount"
+                   TextChanged="BillAmount_OnTextChanged" />
+
+            <Label Text="Choose a tip" />
+            <Button Text="15% tip" Clicked="Tip15_OnClicked" />
+            <Button Text="18% tip" Clicked="Tip18_OnClicked" />
+            <Button Text="20% tip" Clicked="Tip20_OnClicked" />
+
+            <Label x:Name="lblDisplay" Text="Enter an amount and choose a tip."
+                   HorizontalOptions="Center" FontSize="Title" />
+            <Button Text="Clear" Clicked="Clear_OnClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
